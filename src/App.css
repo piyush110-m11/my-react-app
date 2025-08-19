@@ -48,7 +48,8 @@
   background-color: antiquewhite;
   flex-wrap: wrap;
 }
-.Container{
-  margin: 0%;
-  
+.Card{
+  display: flex;
+  padding: 6px;
+  flex-wrap: wrap;
 }

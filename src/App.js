@@ -1,85 +1,22 @@
 import logo from './logo.svg';
 import './App.css';
 import Header from './Header';
-import Footer from './Footer';
 import "bootstrap/dist/css/bootstrap.css"
 import "bootstrap/dist/js/bootstrap"
-import { Container, Row, Col, Card, Nav, Button } from 'react-bootstrap';
+import Button from './Button';
+import Card from './Card';
+
 
 function App() {
+  const handleClick =()=> alert("Button Clicked!");
   return (
-    <div className="App">
-      <Header email="piyush@gmail.com"></Header>
-      <Container fluid className='mx=0'>
-        <Container>
-        <Row>
-          <Col className="text-center"><h1>Our Courses</h1></Col>
-        </Row>
-        <Row className='flex'>
-            <Col lg='4' md="6" className="mb-3">
-            <Card>            
-              
-      <Card.Img variant="top" src="holder.js/100px180" />
-      <Card.Body>
-        <Card.Title>Card Title</Card.Title>
-        <Card.Text>
-          Some quick example text to build on the card title and make up the
-          bulk of the card's content.
-        </Card.Text>
-        <Button variant="primary">Go somewhere</Button>
-      </Card.Body>
-    </Card>
-            </Col>
-            <Col lg='4' md="6" className="mb-3">
-            <Card>            
-              
-      <Card.Img variant="top" src="holder.js/100px180" />
-      <Card.Body>
-        <Card.Title>Card Title</Card.Title>
-        <Card.Text>
-          Some quick example text to build on the card title and make up the
-          bulk of the card's content.
-        </Card.Text>
-        <Button variant="primary">Go somewhere</Button>
-      </Card.Body>
-    </Card>
-              
-            </Col>
-            <Col lg='4' md="6" className="mb-3">
-            <Card>           
-              
-      <Card.Img variant="top" src="holder.js/100px180" />
-      <Card.Body>
-        <Card.Title>Card Title</Card.Title>
-        <Card.Text>
-          Some quick example text to build on the card title and make up the
-          bulk of the card's content.
-        </Card.Text>
-        <Button variant="primary">Go somewhere</Button>
-      </Card.Body>
-    </Card>
-              </Col>
-            <Col lg='4' md="6" className="mb-3">
-            <Card>            
-              
-      <Card.Img variant="top" src="holder.js/100px180" />
-      <Card.Body>
-        <Card.Title>Card Title</Card.Title>
-        <Card.Text>
-          Some quick example text to build on the card title and make up the
-          bulk of the card's content.
-        </Card.Text>
-        <Button variant="primary">Go somewhere</Button>
-      </Card.Body>
-    </Card>
-            </Col>
-          </Row>
-          </Container>
-        </Container>
-      
-
-      
-    </div>
+    <div>
+      <Header email="piyush@gmail.com">Hello world</Header>
+      <button onClick={handleClick}>Click Me</button>
+      <div><Card name="Piyush" age="20" bio="Engineer"/>
+      <Card name="Saini" age="23" bio="Doctor"/>
+      <Card name="Santosh" age="19" bio="Student"/></div>
+      </div>
   );
 }
 
